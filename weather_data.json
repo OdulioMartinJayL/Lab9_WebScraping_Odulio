@@ -1,0 +1,62 @@
+[
+  {
+    "timestamp": "2026-05-04 17:33:51",
+    "city": "Olongapo",
+    "forecast_date": "2026-05-04",
+    "temperature": "32.4",
+    "temperature_min": "26.3",
+    "temperature_max": "38.1",
+    "condition": "Mainly clear",
+    "wind": "W 9.5 km/h",
+    "humidity": "57%",
+    "pressure": "1008.1 hPa",
+    "visibility": "38.0 km",
+    "dew_point": "22.8",
+    "feels_like": "36.4"
+  },
+  {
+    "timestamp": "2026-05-04 17:33:51",
+    "city": "Olongapo",
+    "forecast_date": "2026-05-05",
+    "temperature": "",
+    "temperature_min": "25.8",
+    "temperature_max": "37.6",
+    "condition": "Light drizzle",
+    "wind": "E 18.2 km/h",
+    "humidity": "60.6%",
+    "pressure": "1009.1 hPa",
+    "visibility": "29.8 km",
+    "dew_point": "21.3",
+    "feels_like": "34.4"
+  },
+  {
+    "timestamp": "2026-05-04 17:33:51",
+    "city": "Olongapo",
+    "forecast_date": "2026-05-06",
+    "temperature": "",
+    "temperature_min": "25.3",
+    "temperature_max": "36.3",
+    "condition": "Moderate drizzle",
+    "wind": "E 16.6 km/h",
+    "humidity": "69.5%",
+    "pressure": "1009.1 hPa",
+    "visibility": "22.4 km",
+    "dew_point": "23.3",
+    "feels_like": "34.9"
+  },
+  {
+    "timestamp": "2026-05-04 17:33:51",
+    "city": "Olongapo",
+    "forecast_date": "2026-05-07",
+    "temperature": "",
+    "temperature_min": "25.2",
+    "temperature_max": "38.3",
+    "condition": "Mainly clear",
+    "wind": "ENE 18.0 km/h",
+    "humidity": "61.8%",
+    "pressure": "1008.6 hPa",
+    "visibility": "36.7 km",
+    "dew_point": "21.6",
+    "feels_like": "34.3"
+  }
+]
